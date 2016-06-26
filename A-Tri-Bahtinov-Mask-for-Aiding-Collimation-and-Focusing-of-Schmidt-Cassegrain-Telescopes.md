@@ -47,7 +47,7 @@ If this is the case, it is more efficient to centre it using the Airy disk metho
 * I use the collimation screws that correspond to the other two Bahtinov diffraction directions to get them in focus. The collimation screws that I use was determined by my finger shadow test in the earlier step.
 * If necessary, I refocus the SCT again so that the reference Bahtinov diffraction pattern gets back in focus. I repeat the previous step with the other two Bahtinov diffraction patterns until I am happy with the result.
 
-![Using the mask](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
+![Collimated](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
 
  
 
