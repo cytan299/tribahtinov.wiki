@@ -33,6 +33,17 @@ I generated a movie with [Maskulator](http://www.njnoordhoek.com/?p=376) that sh
 
 ## Using the Tri-Bahtinov mask
 
+* I check that the Airy disk is roughly centred before I use the mask. The doughnut can be far off like I show below
+![Uncollimated](https://github.com/cytan299/tribahtinov/blob/master/pics/airy_asfound.jpg)
+If this is the case, it is more efficient to centre it using the Airy disk than by using the mask.
+* I use my finger to figure out which collimation screw corresponds to which direction by looking at the shadow of the finger of the Airy disk.
+* I then put on the mask, aligning the notches of the mask, or the white thumb screws that I use to the collimation screws.
+![Using the mask](https://github.com/cytan299/tribahtinov/blob/master/pics/IMG_0093.jpg)
+* I focus the SCT so that one of the Bahtinov spikes indicates that the SCT is in focus. I'll call this the reference Bahtinov diffraction pattern. When this is direction is in focus, the other two is probably be not.
+* I use the collimation screws that corresponds to the the other Bahtinov diffraction directions to get them in focus. The collimation screws that I use was determined by my finger shadow test in the earlier step.
+* If necessary, I refocus the SCT again so that the reference Bahtinov diffraction pattern gets back in focus. I repeat the previous step for the other two Bahtinov diffraction patterns until I am happy with the result.
+
+ 
 
 
 
