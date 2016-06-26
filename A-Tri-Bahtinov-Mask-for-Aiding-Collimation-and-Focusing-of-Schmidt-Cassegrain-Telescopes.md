@@ -39,13 +39,15 @@ I generated a movie with [Maskulator](http://www.njnoordhoek.com/?p=376) that sh
 
 If this is the case, it is more efficient to centre it using the Airy disk method than by using the mask.
 * I use my finger to figure out which collimation screw corresponds to which direction by looking at the shadow it casts on the Airy disk.
-* I then put on the mask, aligning the notches of the mask, or the white thumb screws to the collimation screws.
+* I then put on the mask, align the notches of the mask, or the white thumb screws to the collimation screws.
 
 ![Using the mask](https://github.com/cytan299/tribahtinov/blob/master/pics/IMG_0093.jpg)
 
-* I focus the SCT so that one of the Bahtinov spikes indicates that the SCT is in focus. I'll call this the reference Bahtinov diffraction pattern. When this is direction is in focus, the other two is probably be not.
-* I use the collimation screws that corresponds to the the other Bahtinov diffraction directions to get them in focus. The collimation screws that I use was determined by my finger shadow test in the earlier step.
-* If necessary, I refocus the SCT again so that the reference Bahtinov diffraction pattern gets back in focus. I repeat the previous step for the other two Bahtinov diffraction patterns until I am happy with the result.
+* I focus the SCT so that one of the Bahtinov diffraction patterns indicates that the SCT is in focus. I'll call this the reference Bahtinov diffraction pattern. When this direction is in focus, I will probably find that the other two is probably not.
+* I use the collimation screws that correspond to the other two Bahtinov diffraction directions to get them in focus. The collimation screws that I use was determined by my finger shadow test in the earlier step.
+* If necessary, I refocus the SCT again so that the reference Bahtinov diffraction pattern gets back in focus. I repeat the previous step with the other two Bahtinov diffraction patterns until I am happy with the result.
+
+![Using the mask](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
 
  
 
