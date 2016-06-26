@@ -49,6 +49,16 @@ If this is the case, it is more efficient to centre it using the Airy disk metho
 
 ![Collimated](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
 
+# Copyright
+All the software, documentation, hardware that I have written is
+copyright 2016 C.Y. Tan.
+
+All software is released under GPLv3
+
+All documentation is released under Creative Commons
+Attribution-ShareAlike 3.0 Unported License or GNU Free
+Documentation License, Version 1.3
+
  
 
 
