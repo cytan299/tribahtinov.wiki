@@ -55,6 +55,13 @@ If this is the case, it is more efficient to centre it using the Airy disk metho
 
 ![Collimated](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
 
+##Bugs and Suggestions
+
+You can submit bugs and suggestions via the [issues tab](https://github.com/cytan299/tribahtinov/issues).
+
+There is a know bug that I'm not quite sure how to fix at this time:
+* There is a faint dashed line that marks the transition between the upper angled slots and the lower angled slots. The workaround is to either to ignore it or to erase it with a graphics program.
+
 # Copyright
 All the software, documentation, hardware that I have written is
 copyright 2016 C.Y. Tan.
