@@ -33,7 +33,7 @@ I can check that the generated mask works with [Maskulator](http://www.njnoordho
 
 _Maskulator_ can also generate a movie that shows how the diffraction pattern changes during focusing:
 
-![Makulator movie](https://github.com/cytan299/tribahtinov/blob/master/maskulator_movie/maskulator.mpeg)
+[Makulator movie](https://github.com/cytan299/tribahtinov/blob/master/maskulator_movie/maskulator.mpeg)
 
 ## Using the Tri-Bahtinov mask
 
