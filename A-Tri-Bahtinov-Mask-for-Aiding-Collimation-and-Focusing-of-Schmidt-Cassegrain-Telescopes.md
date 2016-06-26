@@ -37,9 +37,9 @@ I generated a movie with [Maskulator](http://www.njnoordhoek.com/?p=376) that sh
 
 ![Uncollimated](https://github.com/cytan299/tribahtinov/blob/master/pics/airy_asfound.jpg)
 
-If this is the case, it is more efficient to centre it using the Airy disk than by using the mask.
-* I use my finger to figure out which collimation screw corresponds to which direction by looking at the shadow of the finger of the Airy disk.
-* I then put on the mask, aligning the notches of the mask, or the white thumb screws that I use to the collimation screws.
+If this is the case, it is more efficient to centre it using the Airy disk method than by using the mask.
+* I use my finger to figure out which collimation screw corresponds to which direction by looking at the shadow it casts on the Airy disk.
+* I then put on the mask, aligning the notches of the mask, or the white thumb screws to the collimation screws.
 
 ![Using the mask](https://github.com/cytan299/tribahtinov/blob/master/pics/IMG_0093.jpg)
 
