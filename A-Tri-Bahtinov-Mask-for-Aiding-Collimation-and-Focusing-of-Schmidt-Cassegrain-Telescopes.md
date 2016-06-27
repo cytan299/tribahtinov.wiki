@@ -1,6 +1,6 @@
 # Introduction
 
-The standard Bahtinov mask is one of the most useful tools for focusing. I think it can be made more useful by upgrading the Bahtinov mask to my Tri-Bahtinov mask to add the ability for checking whether the SCT is well collimated. Below are my instructions for generating the mask and for using it for collimation.
+The standard Bahtinov mask is one of the most useful tools for focusing. I think it can be made more useful by improving the Bahtinov mask by making it three-fold symmetric, i.e. to add two more Bahtinov masks and make it into a Tri-Bahtinov mask. With the Tri-Bahtinov mask, I have added the ability for the mask to check whether the SCT is also well collimated. Below are my instructions for generating any arbitrary sized Tri-Bahtinov mask and for using it for collimation.
 
 ## Generating the Tri-Bahtinov mask
 
