@@ -5,7 +5,7 @@ The standard Bahtinov mask is one of the most useful tools for focusing used in 
 ## Generating the Tri-Bahtinov mask using Satoru Takagi's webapp
 
 Thanks to Satoru Takagi, you can use his webapp to generate the mask rather
-than download and install my program to do this. Here's the link to his Tri-Bahtinov mask generator:
+than downloading and installing my program to do this. Here's the link to his Tri-Bahtinov mask generator:
 
 [Satoru Takagi's Tri-Bahtinov mask generator](http://svg2.mbsrv.net/astro/Tri-Bahtinov.html)
 
