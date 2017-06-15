@@ -62,7 +62,7 @@ If this is the case, it is more efficient to centre it using the Airy disk metho
 
 ![Collimated](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
 
-##Bugs and Suggestions
+## Bugs and Suggestions
 
 You can submit bugs and suggestions via the [issues tab](https://github.com/cytan299/tribahtinov/issues).
 
