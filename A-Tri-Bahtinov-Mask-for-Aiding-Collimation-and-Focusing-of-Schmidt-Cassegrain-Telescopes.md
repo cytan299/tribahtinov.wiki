@@ -60,7 +60,7 @@ If the Airy disk is already roughly centred or if this is just tuning up,
 
 * I use a sheet of paper to block out one set of the Bathtinov masks to figure out which collimation screw corresponds to which direction by looking at the shadow it casts on the diffraction spikes.
 * I focus the SCT so that one of the Bahtinov diffraction patterns indicates that the SCT is in focus. I'll call this the reference Bahtinov diffraction pattern. When this direction is in focus, I will probably find that the other two are not.
-* I use the collimation screws that correspond to the other two Bahtinov diffraction directions to get them in focus. The collimation screws that I use was determined by my finger shadow test in the earlier step.
+* I use the collimation screws that correspond to the other two Bahtinov diffraction directions to get them in focus. The collimation screws that I use was determined by the paper shadow test in the earlier step.
 * If necessary, I refocus the SCT again so that the reference Bahtinov diffraction pattern gets back in focus. I repeat the previous step with the other two Bahtinov diffraction patterns until I am happy with the result.
 
 ![Collimated](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
