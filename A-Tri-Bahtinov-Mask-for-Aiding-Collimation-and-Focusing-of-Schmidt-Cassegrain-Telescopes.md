@@ -69,7 +69,7 @@ If the Airy disk is already roughly centred or if this is just tuning up,
 Method is from S. Takagi's entry in [Cloudy Nights](https://www.cloudynights.com/topic/536410-a-tri-bahtinov-mask-for-sct-collimation-and-focusing/page-4).
 
 * Do an initial collimation with another existing collimation tool.
-** For example, if it is a laser collimator, adjust the secondary mirror so that the optical axis passes through the center of the primary mirror. Next, roughly adjust the primary mirror so that the laser light reflected from the primary mirror returns to the center of the collimator.
+   * For example, if it is a laser collimator, adjust the secondary mirror so that the optical axis passes through the center of the primary mirror. Next, roughly adjust the primary mirror so that the laser light reflected from the primary mirror returns to the center of the collimator.
 * Remove that collimation tool and set up Tri-Bahtinov mask. At this time, match the orientation of the marks of the mask with the adjustment screws of the primary mirror. It is not those of the secondary mirror.
 * Set a test star in the center of the field of view and focus. Be sure to evaluate the collimation with the test star always in the center of the field of view. This is the same for SCT.
 * The collimation using the Tri-Bahtinov mask after that is done only by adjusting the adjustment screws of the primary mirror.
