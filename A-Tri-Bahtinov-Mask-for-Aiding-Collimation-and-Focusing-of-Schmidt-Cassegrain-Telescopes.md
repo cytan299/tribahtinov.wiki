@@ -44,7 +44,7 @@ _Maskulator_ can also generate a movie that shows how the diffraction pattern ch
 
 [Makulator movie](https://github.com/cytan299/tribahtinov/blob/master/maskulator_movie/maskulator.mpeg)
 
-## Using the Tri-Bahtinov mask
+## Using the Tri-Bahtinov mask for SCTs and RCs
 
 * I check that the Airy disk is roughly centred before I use the mask. The doughnut can be far off like I show below
 
@@ -64,6 +64,17 @@ If the Airy disk is already roughly centred or if this is just tuning up,
 * If necessary, I refocus the SCT again so that the reference Bahtinov diffraction pattern gets back in focus. I repeat the previous step with the other two Bahtinov diffraction patterns until I am happy with the result.
 
 ![Collimated](https://github.com/cytan299/tribahtinov/blob/master/pics/corrected.png)
+
+## Using the Tri-Bahtinov mask for Newtonians (S. Takagi)
+Method is from S. Takagi's entry in [Cloudy Nights](https://www.cloudynights.com/topic/536410-a-tri-bahtinov-mask-for-sct-collimation-and-focusing/page-4).
+
+* Do an initial collimation with another existing collimation tool.
+** For example, if it is a laser collimator, adjust the secondary mirror so that the optical axis passes through the center of the primary mirror. Next, roughly adjust the primary mirror so that the laser light reflected from the primary mirror returns to the center of the collimator.
+* Remove that collimation tool and set up Tri-Bahtinov mask. At this time, match the orientation of the marks of the mask with the adjustment screws of the primary mirror. It is not those of the secondary mirror.
+* Set a test star in the center of the field of view and focus. Be sure to evaluate the collimation with the test star always in the center of the field of view. This is the same for SCT.
+* The collimation using the Tri-Bahtinov mask after that is done only by adjusting the adjustment screws of the primary mirror.
+* The relationship between the adjustment screws of the primary mirror and the diffraction image looks the same as that of the SCT, so adjust it just like SCT.
+
 
 ## Bugs and Suggestions
 
