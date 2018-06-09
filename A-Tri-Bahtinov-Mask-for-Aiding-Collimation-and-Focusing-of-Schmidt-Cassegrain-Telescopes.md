@@ -46,13 +46,13 @@ _Maskulator_ can also generate a movie that shows how the diffraction pattern ch
 
 ## Using the Tri-Bahtinov mask for SCTs and RCs
 
-* I check that the Airy disk is roughly centred before I use the mask. The doughnut can be far off like I show below
+* I check that the shadow of the obstruction is roughly centred before I use the mask. The doughnut can be far off like I show below
 
 ![Uncollimated](https://github.com/cytan299/tribahtinov/blob/master/pics/airy_asfound.jpg)
 
 If this is the case, it is more efficient to centre it using the Airy disk method than by using the mask to get it close.
 
-If the Airy disk is already roughly centred or if this is just tuning up,
+If the shadow of the obstruction is already roughly centred or if this is just tuning up,
 
 * I put on the mask, align the notches of the mask, or the white thumb screws to the collimation screws.
 
